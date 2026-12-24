@@ -13,16 +13,8 @@ I enjoy turning ideas into clean, tested, working software.
 - **MomentumRank**: a config-driven, reproducible backtesting engine for a monthly cross-sectional momentum strategy on U.S. stocks. Modular design, next-day execution to avoid look-ahead bias, transaction-cost modeling, and pytest validation.
 - **Expense Tracker & Analytics System**: a Python app on SQLite with full CRUD, SQL-based spending analysis, a Streamlit dashboard, and CSV/PDF report export.
 
-## 🛠️ Tech Stack
-- **Languages:** C++, Java, Python, C, SQL
-- **Core CS:** Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks
-- **Tools:** Git, GitHub, SQLite, Pandas, NumPy, Matplotlib, Streamlit, pytest, Jupyter Noteboo
 
-## 📫 Connect with me
-- LinkedIn: [sushant-singh-8a9755236](https://www.linkedin.com/in/sushant-singh-8a9755236)
-- Email: sushantpratapsingh108@gmail.com
-- # 💫 About Me:
-Aspiring Software Engineer | C++, Java, Python, SQL | DSA & OOP | Building backtesting engines & data apps
+
 
 
 ## 🌐 Socials:
