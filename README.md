@@ -1,4 +1,4 @@
-# Hi, I'm Sushant Singh 👋
+# Hi, I'm Sushant Singh(Sushant Pratap Singh) 👋
 
 Aspiring Software Engineer with a strong base in **C++, Java, Python and SQL**, and a focus on **Data Structures & Algorithms, OOP, DBMS, Operating Systems and Computer Networks**.
 
